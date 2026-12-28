@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "419065090435",
+    "project_id": "babar-mobile-activation",
+    "storage_bucket": "babar-mobile-activation.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:419065090435:android:38d30c41c43ebfab7ce6b6",
+        "android_client_info": {
+          "package_name": "com.babarmobile.appstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7X5QFIJZW7Kaoljl3FBo651X9uZiC5Xw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
